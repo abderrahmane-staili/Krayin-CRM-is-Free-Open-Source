@@ -1,3 +1,10 @@
+
+<p align="center">
+  <img src="Docs/images/bg.png" alt="Northstar CRM AI Automation" width="500" />
+</p>
+
+
+
 # Northstar CRM – AI-Powered CRM & Automation Platform
 
 <p align="center">
