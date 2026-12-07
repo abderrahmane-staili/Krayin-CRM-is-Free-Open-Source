@@ -3,7 +3,6 @@
   <img src="Docs/images/bg.png" alt="Northstar CRM AI Automation" width="500" />
 </p>
 
-# Northstar CRM – AI-Powered CRM & Automation Platform
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-2026-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
@@ -12,6 +11,8 @@
   <img src="https://img.shields.io/badge/Python-Backend-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
 </p>
+
+# Northstar CRM – AI-Powered CRM & Automation Platform
 
 <p align="center">
   **A modern CRM platform designed to integrate AI Agents, intelligent customer support, and workflow automation.**
